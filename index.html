@@ -30,8 +30,8 @@
         </div>
       </div>
 
-      <div class="card">
-        <h2>Tambah Transaksi</h2>
+      <div class="card" id="form-card">
+        <h2 id="form-title">Tambah Transaksi</h2>
         <form id="transaction-form">
           <div class="form-group">
             <label for="type">Jenis</label>
@@ -58,7 +58,17 @@
               required
             />
           </div>
-          <button type="submit">Tambah Transaksi</button>
+          <div>
+            <button type="submit" id="submit-btn">Tambah Transaksi</button>
+            <button
+              type="button"
+              id="cancel-btn"
+              class="cancel-btn"
+              style="display: none"
+            >
+              Batal
+            </button>
+          </div>
         </form>
       </div>
 
@@ -69,6 +79,7 @@
         </div>
       </div>
     </div>
+
     <script src="script.js"></script>
   </body>
 </html>

@@ -106,6 +106,7 @@ button:hover {
 .transaction-item {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 12px;
   border-bottom: 1px solid #eee;
 }
@@ -116,6 +117,7 @@ button:hover {
 
 .transaction-type {
   font-weight: bold;
+  flex: 1;
 }
 
 .income-text {
@@ -134,16 +136,74 @@ button:hover {
   border-radius: 4px;
   cursor: pointer;
   font-size: 14px;
+  margin-left: 5px;
 }
 
 .delete-btn:hover {
   background-color: #c82333;
 }
 
+.edit-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn:hover {
+  background-color: #218838;
+}
+
 .empty-state {
   text-align: center;
   padding: 20px;
   color: #6c757d;
+}
+
+.edit-mode {
+  background-color: #f8f9fa;
+  border-left: 4px solid #28a745;
+  padding-left: 16px;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.cancel-btn:hover {
+  background-color: #5a6268;
+}
+
+.transaction-info {
+  display: flex;
+  flex-direction: column;
+  flex: 2;
+}
+
+.transaction-date {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.transaction-amount {
+  flex: 1;
+  text-align: right;
+  font-weight: bold;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: 5px;
 }
 
 @media (max-width: 600px) {
@@ -153,5 +213,24 @@ button:hover {
 
   .balance-item {
     margin-bottom: 10px;
+  }
+
+  .transaction-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .transaction-info {
+    margin-bottom: 10px;
+  }
+
+  .transaction-amount {
+    text-align: left;
+    margin-bottom: 10px;
+  }
+
+  .transaction-actions {
+    width: 100%;
+    justify-content: flex-end;
   }
 }
